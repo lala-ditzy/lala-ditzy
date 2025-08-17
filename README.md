@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi there !
 
 - I’m currently studying Accounting, but I also enjoy learning Python (basic to intermediate) for scripting, small apps, and data tasks.
 - AI is a big fascination for me—I love experimenting with chatbots, simple AI projects, and seeing what’s possible.
